@@ -1,0 +1,1 @@
+Selected symbol: CBX\nFeatures: ['open_value', 'high_value', 'low_value', 'last_value', 'change_prev_close_percentage', 'turnover']\nTarget: last_value\nWindow size: 30\nChronological split: 70% train, 15% validation, 15% test\nMaximum epochs: 50\nBatch size: 32\nRandom seed: 42\n
